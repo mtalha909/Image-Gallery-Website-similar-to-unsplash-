@@ -1,6 +1,6 @@
 # Aperture
 
-**A grid-based image gallery with live search — a working archive of light.**
+**A grid-based image gallery with live search a working archive of light.**
 
 Search photography from Unsplash, study each frame up close in a lightbox, and
 download the ones you love. Built with React + Vite, a hand-written CSS Grid
@@ -102,10 +102,7 @@ their photographers, with UTM referral links back to Unsplash as required by the
 [API guidelines](https://help.unsplash.com/en/articles/2511315-guideline-attribution).
 Placeholder images are served by [Lorem Picsum](https://picsum.photos).
 
-## Design notes
+## Author
 
-The look is called **Aperture**: a warm-charcoal gallery where each photo is a
-framed print lit from above. The camera iris is the recurring motif — it's the
-logo and the loading spinner. Type pairs **Fraunces** (display), **Hanken
-Grotesk** (UI), and **Space Mono** (the technical metadata line). The accent is a
-deliberate golden "safelight amber," chosen to sit apart from the usual defaults.
+Muhammad Talha Abid
+
